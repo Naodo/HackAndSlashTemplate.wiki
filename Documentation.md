@@ -1,0 +1,1 @@
+Here's the Documentation of the HackAndSlashTemplate
