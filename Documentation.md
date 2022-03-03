@@ -1,4 +1,4 @@
-# Here's the Documentation of the Hack And Slash Template
+Here's the Documentation of the Hack And Slash Template
 
 ## What's the purpose of this template ?
 
