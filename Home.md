@@ -1,8 +1,6 @@
-Welcome to the HackAndSlashTemplate wiki!
+Welcome to the Hack And Slash Template wiki!
 
-[Documentation](https://github.com/Naodo/HackAndSlashTemplate/wiki/Documentation)
 
-[User Manual](https://github.com/Naodo/HackAndSlashTemplate/wiki/User-Manual)
 
 
 
