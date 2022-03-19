@@ -25,4 +25,4 @@
 * Radius (Float) : The witdh of the ability 
 * Cooldown (Float) : The time you have to wait until you can launch the ability again 
 * Ready (Bool) : The state of hte ability, if it can be launched or not
-* Animation (Anim Sequence) : The animation played when the ability is launched /!\ The animation has to have a Hit Trigger, check "........." /!\
+* Animation (Anim Sequence) : The animation played when the ability is launched ⚠️ The animation has to have a Hit Trigger, check "........." ⚠️
