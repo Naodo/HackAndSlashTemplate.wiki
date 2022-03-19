@@ -10,9 +10,19 @@
 
 # Player
 
+## Purpose
+
+The Player Character will be the character controlled by the player, you need to have only one player character in the scene, adding more is useless and can bring bugs.
+
 ## Variables
 
 # Enemy
+
+The Enemy Charcter willbe a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
+
+## Variables
+
+* Aggro Range(Float) : The range the enemy will start following and attaking the player, you can see it when you focus the enemy in edit mode
 
 # Ability 
 
