@@ -36,4 +36,5 @@ If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlas
 ## Controls 
 
 Right Click : Move to the cursor position
+
 Hold Right Click : Move to the direction of the cursor 
