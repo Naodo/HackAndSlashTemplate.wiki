@@ -5,7 +5,7 @@ Here's the Documentation of the Hack And Slash Template
 First you'll have to Clone the repository on your computer
 
 * Click on the "Code" button on the main page
-* If you don't want the next updates of the project click "Download zip". Else click "Open on GitHub Desktop"
+* If you don't want the next updates of the project click "Download zip". Else click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand.
 
 # Tools
 
