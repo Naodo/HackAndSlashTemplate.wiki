@@ -9,9 +9,7 @@ First you'll have to Clone the repository on your computer
 
 Then, add it to your Unreal
 
-
-WIP
-
+⚠️ WIP ⚠️ 
 
 # Tools
 
