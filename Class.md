@@ -22,7 +22,7 @@ The Enemy Charcter willbe a character controlled by a simple AI, You can have as
 
 ## Variables
 
-* Aggro Range(Float) : The range the enemy will start following and attaking the player, you can see it when you focus the enemy in edit mode
+* Aggro Range (Float) : The range the enemy will start following and attaking the player, you can see it when you focus the enemy in edit mode
 
 # Ability 
 
