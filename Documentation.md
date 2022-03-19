@@ -13,7 +13,7 @@ First you'll have to Clone the repository on your computer
 
 ### What is a Character
 
-A Character is an actor that represent the players or enemies, both share a lot a lot of behaviors, for example, an ability created for a player can be used by an enemy, you'll just need to specified the condition of launching the ability, if you want more information, check "........"
+A Character is an actor that represent the players or enemies, both share a lot a lot of behaviors, for example, an ability created for a player can be used by an enemy, you'll just need to specified the condition of launching the ability, if you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#character)
 
 ## Player
 
