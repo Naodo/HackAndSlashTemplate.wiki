@@ -20,12 +20,12 @@ If you want more information, check [Character](https://github.com/Naodo/HackAnd
 A player is the actor the player will be controlling, you can create your own by modifying "BP_Player" Actor or by creating a children of "BP_Player".
 You will be able to set the abilities, like for enemies but you'll also need to define the inputs that trigger them.
 
-If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player)
+If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player)
 
 ## Enemies
 
 An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in range of the ability or not. 
 
-If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
+If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
 
 ## Level
