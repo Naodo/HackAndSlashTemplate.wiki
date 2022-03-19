@@ -47,4 +47,26 @@ Abilities are attacks the player and enemies will be using to fight
 * Radius (Float) : The witdh of the ability 
 * Cooldown (Float) : The time you have to wait until you can launch the ability again 
 * Ready (Bool) : The state of hte ability, if it can be launched or not
-* Animation (Anim Sequence) : The animation played when the ability is launched ⚠️ The animation has to have a Hit Trigger, check "........." ⚠️
+* Animation (Anim Sequence) : The animation played when the ability is launched ⚠️ The animation has to have a Hit Trigger and a Reset State, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#abilityanimation[Ability Animation] ⚠️
+
+## Ability Animation
+
+The animation you want to trigger when launching your ability has to have a "Hit trigger" and a "Reset State", they're Animation Notify, 
+
+### Hit Trigger
+
+Hit trigger is an event that trigger the hitbox of the ability, so that its enabled at a precise frame and not at the beginning, you can add it to your Amin Sequence by : 
+
+* Openning your animation
+* Right Clicking on the notify bar
+* Select "Add Notify" and "An_HitTrigger"
+* Place it where you want the attack to hit the enemies
+
+### Reset State
+
+Reset State is an event that reset the state of your character so he can act again, you can add it to your Amin Sequence by : 
+
+* Openning your animation
+* Right Clicking on the notify bar
+* Select "Add Notify" and "An_ResetState"
+* Place it at the last frame of the animation
