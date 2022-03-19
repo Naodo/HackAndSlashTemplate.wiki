@@ -1,6 +1,10 @@
 # Character 
 
-## Character is the parent class of Player and Enemy, so all the variables and methods it has can also be used by their children
+## Purpose 
+
+Character is the parent class of Player and Enemy, so all the variables and methods it has can also be used by their children
+
+This class is not mean to be instantiated and shouldn't be modified by any mean, you should only use Player and Enemy.
 
 ## Variables
 
@@ -16,11 +20,17 @@
 
 The Player Character will be the character controlled by the player, you need to have only one player character in the scene, adding more is useless and can bring bugs.
 
+If you want to created several type of player character with different abilities for example, you can "Right Click" on "BP_Player" and then "Create a children of this Blueprint". You can do this as many player character as you want
+
 ## Variables
 
 # Enemy
 
-The Enemy Charcter willbe a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
+## Purpose
+
+The Enemy Character willbe a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
+
+If you want to created several type of enemy character with different abilities for example, you can "Right Click" on "BP_Enemy" and then "Create a children of this Blueprint". You can do this as many enmy character as you want
 
 ## Variables
 
