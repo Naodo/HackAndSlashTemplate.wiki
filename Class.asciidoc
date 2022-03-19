@@ -8,9 +8,9 @@ This class is not mean to be instantiated and shouldn't be modified by any mean,
 
 ## Variables
 
-* Max Health : The maximum health the character has
-* Speed : The movement speed of the character
-* Abilities : It's an array of abilities the character will be able to use in play mode, to see what contains an ability, check [Ability](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability)
+* Max Health (Float) : The maximum health the character has
+* Speed (Float) : The movement speed of the character
+* Abilities (Array<Ability>): It's an array of abilities the character will be able to use in play mode, to see what contains an ability, check [Ability](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability)
 
 # Player
 
