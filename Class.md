@@ -1,5 +1,7 @@
 # Character 
 
+## Character is the parent class of Player and Enemy, so all the variables and methods it has can also be used by their children
+
 ## Variables
 
 * Max Health : The maximum health the character has
