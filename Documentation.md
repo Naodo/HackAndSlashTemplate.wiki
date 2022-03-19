@@ -5,7 +5,9 @@ Here's the Documentation of the Hack And Slash Template
 First you'll have to Clone the repository on your computer
 
 * Click on the "Code" button on the main page
-* If you don't want the next updates of the project click "Download zip". Else click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand.
+* If you want the next updates of the project click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand. Or you can just click "Download zip" if you want to download the project ( You'll need to manually download the project again if you want the updates )
+
+Then, add it to your Unreal
 
 # Tools
 
