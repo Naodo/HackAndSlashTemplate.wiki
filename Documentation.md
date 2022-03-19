@@ -29,5 +29,3 @@ If you want more information, check [Player](https://github.com/Naodo/HackAndSla
 An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in range of the ability or not. 
 
 If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
-
-### Level
