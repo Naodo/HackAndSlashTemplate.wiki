@@ -20,6 +20,7 @@ If you want more information, check [Character](https://github.com/Naodo/HackAnd
 ### Player
 
 A player is the actor the player will be controlling, you can create your own by modifying "BP_Player" Actor or by creating a children of "BP_Player".
+
 You will be able to set the abilities, like for enemies but you'll also need to define the inputs that trigger them.
 
 If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player)
