@@ -19,3 +19,9 @@
 ## Ability 
 
 ### Variables
+
+* Damage (Float) : The base damage the ability is dealing if it hits its target
+* Range (Float) : The range of the ability 
+* Radius (Float) : The witdh of the ability 
+* Cooldown (Float) : The time you have to wait until you can launch the ability again 
+* Ready (Bool) : The state of hte ability, if it can be launched or not
