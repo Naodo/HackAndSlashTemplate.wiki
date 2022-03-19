@@ -25,19 +25,19 @@ Then, add it to your Unreal
 
 ## Introduction to classes
 
-### 1.  Characters
+### I Characters
 
 A Character is an actor that represent the players or enemies, both share a lot a lot of behaviors, for example, an ability created for a player can be used by an enemy, you'll just need to specified the condition of launching the ability. 
 
 If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#character)
 
-### 2. Player
+### II Player
 
 A player is the actor the player will be controlling.
 
 If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player)
 
-### 3. Enemies
+### III Enemies
 
 An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in range of the ability or not. 
 
