@@ -1,8 +1,6 @@
-# Tool's Classes
+# Character 
 
-## Character 
-
-### Variables
+## Variables
 
 * Max Health : The maximum health the character has
 
@@ -10,15 +8,15 @@
 
 * Abilities : It's an array of abilities the character will be able to use in play mode, to see what contains an ability, check [Ability](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability)
 
-## Player
+# Player
 
-### Variables
+## Variables
 
-## Enemy
+# Enemy
 
-## Ability 
+# Ability 
 
-### Variables
+## Variables
 
 * Damage (Float) : The base damage the ability is dealing if it hits its target
 * Range (Float) : The range of the ability 
