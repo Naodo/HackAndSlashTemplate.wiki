@@ -36,6 +36,10 @@ If you want to created several type of enemy character with different abilities 
 
 # Ability 
 
+## Purpose
+
+Abilities are attacks the player and enemies will be using to fight 
+
 ## Variables
 
 * Damage (Float) : The base damage the ability is dealing if it hits its target
