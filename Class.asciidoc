@@ -55,18 +55,18 @@ The animation you want to trigger when launching your ability has to have a "Hit
 
 ### Hit Trigger
 
-Hit trigger is an event that trigger the hitbox of the ability, so that its enabled at a precise frame and not at the beginning, you can add it to your Amin Sequence by : 
+Hit trigger is an event that trigger the hitbox of the ability, so that its enabled at a precise frame and not at the beginning, you can add it to your Amin Sequence : 
 
-* Openning your animation
-* Right Clicking on the notify bar
+* Open your animation
+* Right Click on the notify bar
 * Select "Add Notify" and "An_HitTrigger"
 * Place it where you want the attack to hit the enemies
 
 ### Reset State
 
-Reset State is an event that reset the state of your character so he can act again, you can add it to your Amin Sequence by : 
+Reset State is an event that reset the state of your character so he can act again, you can add it to your Amin Sequence : 
 
-* Openning your animation
-* Right Clicking on the notify bar
+* Open your animation
+* Right Click on the notify bar
 * Select "Add Notify" and "An_ResetState"
 * Place it at the last frame of the animation
