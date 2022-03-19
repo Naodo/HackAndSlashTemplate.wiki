@@ -34,3 +34,8 @@ An enemy is an actor controlled by an AI, the ability it'll use will be random a
 You can create your own by modifying "BP_Enemy" Actor or by creating a children of "BP_Enemy".
 
 If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
+
+## Controls 
+
+Right Click : Move to the cursor position
+Hold Right Click : Move to the direction of the cursor 
