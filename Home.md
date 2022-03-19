@@ -1,6 +1,6 @@
 Welcome to the Hack And Slash Template wiki!
 
-## What's the purpose of this template 
+# What's the purpose of this template 
 
 You'll be able to create easily a Hack & Slash game with many tools available to you
 
@@ -9,6 +9,45 @@ You'll be able to create easily a Hack & Slash game with many tools available to
 You need to know the basics of Unreal Engine 5, understand what is an actor, a component, etc...
 
 You can also add new animations, materials or assets to the template so having some knowledge on a 3D software can be usefull
+
+# How to use it
+
+First you'll have to Clone the repository on your computer
+
+* Click on the "Code" button on the main page
+* If you want the next updates of the project click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand. Or you can just click "Download zip" if you want to download the project ( You'll need to manually download the project again if you want the updates )
+
+Then, add it to your Unreal
+
+⚠️ WIP ⚠️ 
+
+# Tools
+
+## Introduction to classes
+
+### Characters
+
+A Character is an actor that represent the players or enemies, both share a lot a lot of behaviors, for example, an ability created for a player can be used by an enemy, you'll just need to specified the condition of launching the ability. 
+
+If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#character)
+
+### Player
+
+A player is the actor the player will be controlling.
+
+If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player)
+
+### Enemies
+
+An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in range of the ability or not. 
+
+If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
+
+## Controls 
+
+Right Click : Move to the cursor position
+
+Hold Right Click : Move to the direction of the cursor 
 
 
 
