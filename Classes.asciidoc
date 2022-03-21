@@ -59,7 +59,7 @@ Hit trigger is an event that trigger the hitbox of the ability, so that its enab
 
 * Open your animation
 * Right Click on the notify bar
-* Select "Add Notify" and "An_HitTrigger"
+* Select "Add Notify" and "AN_HitTrigger"
 * Place it where you want the attack to hit the enemies
 
 ## Reset State
@@ -68,5 +68,5 @@ Reset State is an event that reset the state of your character so he can act aga
 
 * Open your animation
 * Right Click on the notify bar
-* Select "Add Notify" and "An_ResetState"
-* Place it at the last frame of the animation
+* Select "Add Notify" and "AN_ResetState"
+* Place it when you want the animation to be cancelable by another one
