@@ -12,7 +12,7 @@ For anything else, contact me at _benier.arnaud@bellecour.pro_
 ## Prerequisite
 You'll need to have Unreal Engine version UE5 preview 2 or above.
 
-You need to know the basics of Unreal Engine, understand what is an actor, a component, etc...
+You need to know the basics of Unreal Engine, understand what is an actor, be able to import 
 
 You can also add new animations, materials or assets to the template so having some knowledge on a 3D or a sound software can be usefull.
 If you want to change assets in the template, you can use :
