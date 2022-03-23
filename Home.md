@@ -10,13 +10,16 @@ If you have any issue on the use of this template, please make a ticket in the t
 For anything else, contact me at _benier.arnaud@bellecour.pro_
 
 ## Prerequisite
-You're Unreal Engine version should be above UE5 preview 2.
+You'll need to have Unreal Engine version UE5 preview 2 or above.
 
 You need to know the basics of Unreal Engine, understand what is an actor, a component, etc...
 
 You can also add new animations, materials or assets to the template so having some knowledge on a 3D or a sound software can be usefull.
+If you want to change assets in the template, you can use :
 
-Animation and 3D Models should be in .fbx
+* A Picture Editor (Photoshop / Gimp)
+* A 3D Software (AutoDesk Max / Blender)
+* A Sound Software (Audacity)
 
 # How to use it
 
