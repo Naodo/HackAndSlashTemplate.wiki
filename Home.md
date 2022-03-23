@@ -1,8 +1,13 @@
-Welcome to the Hack And Slash Template wiki!
+Welcome to the Solo Hack And Slash Template wiki!
 
 # What's the purpose of this template 
+This user manual will guide you to use the Solo Hack’n’Slash Template. 
 
 You'll be able to create easily a Hack & Slash game with many tools available to you, as well as your own abilities for you or your foes.
+
+If you have any issue on the use of this template, please make a ticket in the tab [Issues](https://github.com/Naodo/HackAndSlashTemplate/issues)
+
+For anything else, contact me at _benier.arnaud@bellecour.pro_
 
 ## Prerequisite
 You're Unreal Engine version should be above UE5 preview 2.
