@@ -1,18 +1,16 @@
 Welcome to the Solo Hack And Slash Template wiki!
 
 # What's the purpose of this template 
-This user manual will guide you to use the Solo Hack’n’Slash Template. 
+This user manual will guide you to use the Solo Hack’n’Slash Template. You'll be able to create a game where you can slaugther a whole bunch of enemies with great abilities.
 
 You'll be able to create easily a Hack & Slash game with many tools available to you, as well as your own abilities for you or your foes.
 
 If you have any issue on the use of this template, please make a ticket in the tab [Issues](https://github.com/Naodo/HackAndSlashTemplate/issues)
 
-For anything else, contact me at _benier.arnaud@bellecour.pro_
-
 ## Prerequisite
 You'll need to have Unreal Engine version UE5 preview 2 or above.
 
-You need to know the basics of Unreal Engine, understand what is an actor, be able to import 
+You need to know the basics of Unreal Engine, understand what is an actor, implement animations, etc ...
 
 You can also add new animations, materials or assets to the template so having some knowledge on a 3D or a sound software can be usefull.
 If you want to change assets in the template, you can use :
@@ -27,7 +25,6 @@ First you'll have to Clone the repository on your computer
 
 * Click on the "Code" button on the main page
 * If you want the next updates of the project click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand. )
-* Or you can just click "Download zip" if you want to download the project ( You'll need to manually download the project again if you want the updates )
 
 Then, add it to your Unreal
 
@@ -66,6 +63,15 @@ If you want more information, check [Ability](https://github.com/Naodo/HackAndSl
 Right Click : Move to the cursor position
 
 Hold Right Click : Move to the direction of the cursor 
+
+# Informations 
+Release : 0.6
+
+Developper : Arnaud Benier Moine
+
+Mail : _benier.arnaud@bellecour.pro_
+
+Student at Bellecour École in 2nd year of Game Programming.
 
 
 
