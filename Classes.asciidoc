@@ -10,7 +10,7 @@ This class is not mean to be instantiated and shouldn't be modified by any mean,
 
 * Max Health (Float) : The maximum health the character has
 * Speed (Float) : The movement speed of the character
-* Abilities (Array<Ability>) : It's an array of abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability[Ability]
+* Abilities (Array of Ability) : they're the abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability[Ability]
 
 # Player
 
@@ -22,13 +22,17 @@ If you want to created several type of player character with different abilities
 
 ## Variables
 
+No particular variable
+
 # Enemy
 
 ## Purpose
 
 The Enemy Character willbe a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
 
-If you want to created several type of enemy character with different abilities for example, you can "Right Click" on "BP_Enemy" and then "Create a children of this Blueprint". You can do this as many enmy character as you want
+If you want to created several type of enemy character with different abilities for example, you can "Right Click" on "BP_Enemy" and then "Create a children of this Blueprint". You can do this as many enemy character as you want
+
+The AI gets the ability it can use when the player is on range to hit him and according to this list, it launch a random attack.
 
 ## Variables
 
@@ -42,12 +46,18 @@ Abilities are attacks the player and enemies will be using, they can be created 
 
 ## Variables
 
+** Global :
 * Damage (Float) : The base damage the ability is dealing if it hits its target
 * Range (Float) : The range of the ability 
 * Radius (Float) : The witdh of the ability 
+* Forward Offset (Float) : The offset on the attack hitbox at the start of it
 * Cooldown (Float) : The time you have to wait until you can launch the ability again 
 * Ready (Bool) : The state of hte ability, if it can be launched or not
 * Animation (Anim Sequence) : The animation played when the ability is launched ⚠️ The animation has to have a Hit Trigger and a Reset State, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability-animation[Ability Animation] ⚠️
+
+** Ranged Attack :
+* Ranged Attack (Bool) : The attack'll be launched at cursor position or at Max Range
+* Max Range (Float) : The maximum range the ability canbe launched
 
 # Ability Animation
 
