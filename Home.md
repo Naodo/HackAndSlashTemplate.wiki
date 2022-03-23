@@ -16,7 +16,7 @@ You can also add new animations, materials or assets to the template so having s
 If you want to change assets in the template, you can use :
 
 * A Picture Editor (Photoshop / Gimp)
-* A 3D Software (AutoDesk Max / Blender)
+* A 3D Software (AutoDesk Max / Blender) : Your models need to be in centimeters
 * A Sound Software (Audacity)
 
 # How to use it
