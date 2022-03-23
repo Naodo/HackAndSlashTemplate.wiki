@@ -5,10 +5,11 @@ Welcome to the Hack And Slash Template wiki!
 You'll be able to create easily a Hack & Slash game with many tools available to you, as well as your own abilities for you or your foes.
 
 ## Prerequisite
+You're Unreal version should be above UE5 preview 2.
 
-You need to know the basics of Unreal Engine 5, understand what is an actor, a component, etc...
+You need to know the basics of Unreal Engine, understand what is an actor, a component, etc...
 
-You can also add new animations, materials or assets to the template so having some knowledge on a 3D software can be usefull
+You can also add new animations, materials or assets to the template so having some knowledge on a 3D or a sound software can be usefull.
 
 # How to use it
 
