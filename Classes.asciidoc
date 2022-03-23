@@ -28,7 +28,7 @@ No particular variable
 
 ## Purpose
 
-The Enemy Character willbe a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
+The Enemy Character will be a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
 
 If you want to created several type of enemy character with different abilities for example, you can "Right Click" on "BP_Enemy" and then "Create a children of this Blueprint". You can do this as many enemy character as you want
 
