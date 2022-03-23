@@ -2,7 +2,7 @@ Welcome to the Hack And Slash Template wiki!
 
 # What's the purpose of this template 
 
-You'll be able to create easily a Hack & Slash game with many tools available to you, you'll be able to create your own abilities for you or your foes.
+You'll be able to create easily a Hack & Slash game with many tools available to you, as well as your own abilities for you or your foes.
 
 ## Prerequisite
 
@@ -15,7 +15,8 @@ You can also add new animations, materials or assets to the template so having s
 First you'll have to Clone the repository on your computer
 
 * Click on the "Code" button on the main page
-* If you want the next updates of the project click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand. Or you can just click "Download zip" if you want to download the project ( You'll need to manually download the project again if you want the updates )
+* If you want the next updates of the project click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand. )
+* Or you can just click "Download zip" if you want to download the project ( You'll need to manually download the project again if you want the updates )
 
 Then, add it to your Unreal
 
