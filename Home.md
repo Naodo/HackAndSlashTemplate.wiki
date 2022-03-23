@@ -34,9 +34,9 @@ If you want more information, check [Character](https://github.com/Naodo/HackAnd
 
 ### II. Player
 
-A player is the actor the player will be controlling.
+A player is the actor the player will be controlling. It'll also need a controller to work.
 
-If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player)
+If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player) and [Controller](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#controller)
 
 ### III. Enemies
 
