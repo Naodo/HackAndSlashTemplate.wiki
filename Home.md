@@ -11,6 +11,8 @@ You need to know the basics of Unreal Engine, understand what is an actor, a com
 
 You can also add new animations, materials or assets to the template so having some knowledge on a 3D or a sound software can be usefull.
 
+Animation and 3D Models should be in .fbx
+
 # How to use it
 
 First you'll have to Clone the repository on your computer
