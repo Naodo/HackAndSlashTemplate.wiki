@@ -39,9 +39,15 @@ If you want more information, check [Player](https://github.com/Naodo/HackAndSla
 
 ### III. Enemies
 
-An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in range of the ability or not. 
+An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in ability's range or not. 
 
 If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
+
+### IV. Ability
+
+An Ability is a type of attack your character will be using, it can be customize throught the parameters.
+
+If you want more information, check [Ability](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability)
 
 ## Controls 
 
