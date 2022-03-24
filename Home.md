@@ -38,25 +38,25 @@ Then, add it to your Unreal
 
 A Character is an actor that represent the players or enemies, both share a lot a lot of behaviors, for example, an ability created for a player can be used by an enemy, you'll just need to specified the condition of launching the ability. 
 
-If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#character)
+If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#character)
 
 ### II. Player
 
 A player is the actor the player will be controlling. It'll also need a controller to work.
 
-If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#player) and [Controller](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#controller)
+If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#player)
 
 ### III. Enemies
 
 An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in ability's range or not. 
 
-If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#enemy)
+If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#enemy)
 
 ### IV. Ability
 
 An Ability is a type of attack your character will be using, it can be customize throught the parameters.
 
-If you want more information, check [Ability](https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability)
+If you want more information, check [Ability](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability)
 
 ## Controls 
 
