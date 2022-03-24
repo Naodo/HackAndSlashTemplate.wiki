@@ -80,3 +80,7 @@ Reset State is an event that reset the state of your character so he can act aga
 * Right Click on the notify bar
 * Select "Add Notify" and "AN_ResetState"
 * Place it when you want the animation to be cancelable by another one
+
+Video example of how to implement : 
+
+image::https://media.discordapp.net/attachments/764789917300686868/956545154116894740/AnimationNotify.gif?width=795&height=676[Video]
