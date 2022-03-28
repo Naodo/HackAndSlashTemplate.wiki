@@ -10,7 +10,7 @@ This class is not mean to be instantiated and shouldn't be modified by any mean,
 
 * Max Health (Float) : The maximum health the character has
 * Speed (Float) : The movement speed of the character
-* Abilities (Array of Ability) : they're the abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Class#ability[Ability]
+* Abilities (Array of Ability) : they're the abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability[Ability]
 
 # Player
 
