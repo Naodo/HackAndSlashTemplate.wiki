@@ -18,7 +18,7 @@ This class is not mean to be instantiated and shouldn't be modified by any mean,
 
 The Player Character will be the character controlled by the player, you need to have only one player character in the scene, adding more is useless and can bring bugs.
 
-If you want to created several type of player character with different abilities for example, you can "Right Click" on "BP_Player" and then "Create a children of this Blueprint". You can do this as many player character as you want
+If you want to created several type of player character with different abilities for example, you can "Right Click", "create a new "BLueprint Class" and look for "BP_Player". You can do this as many player character as you want
 
 ## Variables
 
@@ -30,7 +30,7 @@ No particular variable
 
 The Enemy Character will be a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
 
-If you want to created several type of enemy character with different abilities for example, you can "Right Click" on "BP_Enemy" and then "Create a children of this Blueprint". You can do this as many enemy character as you want
+If you want to created several type of player character with different abilities for example, you can "Right Click", "create a new "BLueprint Class" and look for "BP_Enemy". You can do this as many enemies as you want
 
 The AI gets the ability it can use when the player is on range to hit him and according to this list, it launch a random attack.
 
@@ -56,8 +56,15 @@ Abilities are attacks the player and enemies will be using, they can be created 
 * Animation (Anim Sequence) : The animation played when the ability is launched ⚠️ The animation has to have a Hit Trigger and a Reset State, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability-animation[Ability Animation] ⚠️
 
 ** Ranged Attack :
-* Ranged Attack (Bool) : The attack'll be launched at cursor position or at Max Range
+* Is Ranged Attack (Bool) : The attack'll be launched at cursor position or at Max Range
 * Max Range (Float) : The maximum range the ability canbe launched
+
+** Hold Attack :
+* Is Hold Attack (bool) : The attack'll be charged and then used once the key is release
+* Max Time (Float) : Time needed to get the maximum damage output of the attack
+* Multiplier (Float) : Damage multiplier once max time is reached
+* Attack Animation (Anim Sequence) : The actual animation played when the ability is launched ⚠️ Animation should be the charging animation ⚠️
+* Time Launched (Float) : Don't affect the attack's behavior, this varibale can be ignored
 
 # Ability Animation
 
