@@ -37,8 +37,10 @@ The AI gets the ability it can use when the player is on range to hit him and ac
 
 ## Variables
 
-* Basic Aggro Range (Float) : The range the enemy will start following and attaking the player, you can see it when you focus the enemy in edit mode
-* Extanded Aggro Range (Float) : This range will replace Basic Aggro Range when the player take the aggro a an enemy or if he hit an enemy
+* Basic Aggro Range (Float) : The range the enemy will start following and attaking the player
+* Extanded Aggro Range (Float) : This range will replace Basic Aggro Range when the player take the aggro of an enemy or if he hit an enemy, the range is reset once the ennemy wait 3 seconds at its original position
+
+You can see both of aggro range when you focus the enemy in edit mode.
 
 # Ability 
 
@@ -64,8 +66,8 @@ Abilities are attacks the player and enemies will be using, they can be created 
 * Is Ranged Attack (Bool) : The attack'll be launched at cursor position or at Max Range
 * Max Range (Float) : The maximum range the ability canbe launched
 
-** Hold Attack :
-* Is Hold Attack (Bool) : The attack'll be charged and then used once the key is release
+** Charged Attack :
+* Is Charged Attack (Bool) : The attack'll be charged and then used once the key is release
 * Max Time (Float) : Time needed to get the maximum damage output of the attack
 * Multiplier (Float) : Damage multiplier once max time is reached
 * Attack Animation (Anim Sequence) : The actual animation played when the ability is launched ⚠️ Animation in Global should be the charging 
