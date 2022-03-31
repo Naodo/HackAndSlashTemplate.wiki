@@ -1,10 +1,12 @@
-# Character 
+# Player
 
-## Purpose 
+## Purpose
 
-Character is the parent class of Player and Enemy, so all the variables and methods it has can also be used by their children
+The Player Character will be the character controlled by the player, *you need to have only one player character in the scene*, adding more is useless and can bring bugs.
 
-This class is not mean to be instantiated and shouldn't be modified by any mean, you should only use Player and Enemy.
+## How to Create
+
+If you want to created several type of player character with different abilities for example, you can *"Right Click"* on the content drawer, *"create a new "BLueprint Class"* and look for *"BP_Player"*. You can do this as many player character as you want
 
 ## Variables
 
@@ -13,30 +15,24 @@ This class is not mean to be instantiated and shouldn't be modified by any mean,
 * Debug (Bool) : Allow you to see the hitboxes of abilities
 * Abilities (Array of Ability) : they're the abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability[Ability]
 
-# Player
-
-## Purpose
-
-The Player Character will be the character controlled by the player, you need to have only one player character in the scene, adding more is useless and can bring bugs.
-
-If you want to created several type of player character with different abilities for example, you can "Right Click", "create a new "BLueprint Class" and look for "BP_Player". You can do this as many player character as you want
-
-## Variables
-
-No particular variable
-
 # Enemy
 
 ## Purpose
 
-The Enemy Character will be a character controlled by a simple AI, You can have as many enemy as you want in the scene, they will always focus the player once it enters their aggro range.
-
-If you want to created several type of player character with different abilities for example, you can "Right Click", "create a new "BLueprint Class" and look for "BP_Enemy". You can do this as many enemies as you want
+The Enemy Character will be a character controlled by a simple AI, *you can have as many enemy as you want in the scene*, they will always focus the player once it enters their aggro range.
 
 The AI gets the ability it can use when the player is on range to hit him and according to this list, it launch a random attack.
 
+## How to Create
+
+If you want to created several type of player character with different abilities for example, you can *"Right Click"* on the content drawer, *"create a new "Blueprint Class"* and look for *"BP_Enemy"*. You can do this as many enemies as you want
+
 ## Variables
 
+* Max Health (Float) : The maximum health the character has
+* Speed (Float) : The movement speed of the character
+* Debug (Bool) : Allow you to see the hitboxes of abilities
+* Abilities (Array of Ability) : they're the abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability[Ability]
 * Basic Aggro Range (Float) : The range the enemy will start following and attaking the player
 * Extanded Aggro Range (Float) : This range will replace Basic Aggro Range when the player take the aggro of an enemy or if he hit an enemy, the range is reset once the ennemy wait 3 seconds at its original position
 
@@ -46,7 +42,11 @@ You can see both of aggro range when you focus the enemy in edit mode.
 
 ## Purpose
 
-Abilities are attacks the player and enemies will be using, they can be created by creating a children of the bluprint class "Abiliy".
+Abilities are attacks the player and enemies will be using. All abilities can be used every type of players and enemies, only the animations has to be changed.
+
+## How to Create
+
+If you want to created abilities, you can *"Right Click"* on the content drawer, *"create a new "Blueprint Class"* and look for *"Ability"*. You can do this as many times as you want
 
 ## Variables
 
