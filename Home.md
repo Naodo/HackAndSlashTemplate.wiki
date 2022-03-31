@@ -5,7 +5,7 @@ This user manual will guide you to use the Solo Hack’n’Slash Template. You'l
 
 You'll be able to create easily a Hack & Slash game with many tools available to you, as well as your own abilities for you or your foes.
 
-If you have any issue on the use of this template, please make a ticket in the tab [Issues](https://github.com/Naodo/HackAndSlashTemplate/issues)
+If you have any issue on the use of this template or you would like to have an additionnal feature, please make a ticket in the tab [Issues](https://github.com/Naodo/HackAndSlashTemplate/issues)
 
 ## Prerequisite
 You'll need to have Unreal Engine version UE5 preview 2 or above.
@@ -65,6 +65,7 @@ Right Click : Move to the cursor position
 Hold Right Click : Move to the direction of the cursor 
 
 # Informations 
+
 Release : 0.6
 
 Developper : Arnaud Benier Moine
