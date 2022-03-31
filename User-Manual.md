@@ -1,1 +1,0 @@
-Here's a quick User Manual
