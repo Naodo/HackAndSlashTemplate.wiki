@@ -37,7 +37,8 @@ The AI gets the ability it can use when the player is on range to hit him and ac
 
 ## Variables
 
-* Aggro Range (Float) : The range the enemy will start following and attaking the player, you can see it when you focus the enemy in edit mode
+* Basic Aggro Range (Float) : The range the enemy will start following and attaking the player, you can see it when you focus the enemy in edit mode
+* Extanded Aggro Range (Float) : This range will replace Basic Aggro Range when the player take the aggro a an enemy or if he hit an enemy
 
 # Ability 
 
@@ -53,7 +54,6 @@ Abilities are attacks the player and enemies will be using, they can be created 
 * Radius (Float) : The witdh of the ability 
 * Forward Offset (Float) : The offset on the attack hitbox at the start of it
 * Cooldown (Float) : The time you have to wait until you can launch the ability again 
-* Ready (Bool) : The state of hte ability, if it can be launched or not
 * Image (Texture 2D) : The icon displayed on the UI in game (Useless for enemies).
 * VFX (Niagara System) : Play the referenced VFX
 * Scale VFX (Vector) : Define the scale of the VFX 
@@ -65,15 +65,18 @@ Abilities are attacks the player and enemies will be using, they can be created 
 * Max Range (Float) : The maximum range the ability canbe launched
 
 ** Hold Attack :
-* Is Hold Attack (bool) : The attack'll be charged and then used once the key is release
+* Is Hold Attack (Bool) : The attack'll be charged and then used once the key is release
 * Max Time (Float) : Time needed to get the maximum damage output of the attack
 * Multiplier (Float) : Damage multiplier once max time is reached
-* Attack Animation (Anim Sequence) : The actual animation played when the ability is launched ⚠️ Animation should be the charging animation ⚠️
-* Time Launched (Float) : Don't affect the attack's behavior, this varibale can be ignored
+* Attack Animation (Anim Sequence) : The actual animation played when the ability is launched ⚠️ Animation in Global should be the charging 
+animation, this one is the actual attack ⚠️
+* Charged VFX (Niagara System) : The VFX played when charging
+* Charged Scale VFX (Vector) : The Scale of the VFX played
+* Charged SFX (Sound Cue) : The SFX played during the charging
 
 # Ability Animation
 
-The animation you want to trigger when launching your ability has to have a "Hit trigger" and a "Reset State", they're Animation Notify, 
+The animation you want to trigger when launching your attack has to have a "Hit trigger" and a "Reset State", they're Animation Notify, 
 
 ## Hit Trigger
 
