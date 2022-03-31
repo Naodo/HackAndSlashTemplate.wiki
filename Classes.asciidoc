@@ -1,33 +1,39 @@
-# Player
+# Characters
 
-## Purpose
+## Player
+
+### Purpose
 
 The Player Character will be the character controlled by the player, *you need to have only one player character in the scene*, adding more is useless and can bring bugs.
 
-## How to Create
+If you want to change the size of your Player, change the *"Scale"* section in *"Transform"*
+
+### How to Create
 
 If you want to created several type of player character with different abilities for example, you can *"Right Click"* on the content drawer, *"create a new "BLueprint Class"* and look for *"BP_Player"*. You can do this as many player character as you want
 
-## Variables
+### Variables
 
 * Max Health (Float) : The maximum health the character has
 * Speed (Float) : The movement speed of the character
 * Debug (Bool) : Allow you to see the hitboxes of abilities
 * Abilities (Array of Ability) : they're the abilities the character will be able to use in play mode, to see how to define an ability, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability[Ability]
 
-# Enemy
+## Enemy
 
-## Purpose
+### Purpose
 
 The Enemy Character will be a character controlled by a simple AI, *you can have as many enemy as you want in the scene*, they will always focus the player once it enters their aggro range.
 
 The AI gets the ability it can use when the player is on range to hit him and according to this list, it launch a random attack.
 
-## How to Create
+If you want to change the size of your Enemy, change the *"Scale"* section in *"Transform"*
+
+### How to Create
 
 If you want to created several type of player character with different abilities for example, you can *"Right Click"* on the content drawer, *"create a new "Blueprint Class"* and look for *"BP_Enemy"*. You can do this as many enemies as you want
 
-## Variables
+### Variables
 
 * Max Health (Float) : The maximum health the character has
 * Speed (Float) : The movement speed of the character
@@ -40,15 +46,15 @@ You can see both of aggro range when you focus the enemy in edit mode.
 
 # Ability 
 
-## Purpose
+### Purpose
 
 Abilities are attacks the player and enemies will be using. All abilities can be used every type of players and enemies, only the animations has to be changed.
 
-## How to Create
+### How to Create
 
 If you want to created abilities, you can *"Right Click"* on the content drawer, *"create a new "Blueprint Class"* and look for *"Ability"*. You can do this as many times as you want
 
-## Variables
+### Variables
 
 ** Global :
 * Damage (Float) : The base damage the ability is dealing if it hits its target
@@ -75,6 +81,32 @@ animation, this one is the actual attack ⚠️
 * Charged VFX (Niagara System) : The VFX played when charging
 * Charged Scale VFX (Vector) : The Scale of the VFX played
 * Charged SFX (Sound Cue) : The SFX played during the charging
+
+# Level 
+
+## Door 
+
+### Purpose
+
+The Door is initialy shutted down, but it open itself once every enemies referenced in it are dead
+
+### How to Create
+
+You can find the door blueprint in the content drawer, in the *"Level"* directory.
+
+### Variable
+
+* Enemies (Array of Enemy) : List of enemies to kill to open the door
+
+## Chest
+
+### Purpose
+
+The Chest define the end of the level, once the player step on it, the game is over.
+
+### How to Create
+
+You can find the chest blueprint in the content drawer, in the *"Level"* directory.
 
 # Ability Animation
 
