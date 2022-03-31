@@ -54,7 +54,9 @@ Abilities are attacks the player and enemies will be using, they can be created 
 * Forward Offset (Float) : The offset on the attack hitbox at the start of it
 * Cooldown (Float) : The time you have to wait until you can launch the ability again 
 * Ready (Bool) : The state of hte ability, if it can be launched or not
-* Image (Texture 2D) : The icon displayed on the UI in game.
+* Image (Texture 2D) : The icon displayed on the UI in game (Useless for enemies).
+* VFX (Niagara System) : Play the referenced VFX
+* SFX (Sound Cue) : Play the referenced sound
 * Animation (Anim Sequence) : The animation played when the ability is launched ⚠️ The animation has to have a Hit Trigger and a Reset State, check https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#ability-animation[Ability Animation] ⚠️
 
 ** Ranged Attack :
