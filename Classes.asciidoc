@@ -54,8 +54,7 @@ In game, your abilities are represented by an icon that you choose during the ab
 
 There is also icons on ability if they are special, for instance if you see this icon : 
 
-image::https://media.discordapp.net/attachments/764789917300686868/959824183230070825/HoldIcon.png?width=50&height=50[Video]
-
+image::https://media.discordapp.net/attachments/764789917300686868/959824183230070825/HoldIcon.png?width=50&height=50[ChargedAttack] 
 This means the ability is a charged attack and the user has to keep the button pressed when launching it.
 
 ### How to Create
