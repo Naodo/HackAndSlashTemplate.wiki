@@ -28,9 +28,7 @@ First you'll have to Clone the repository on your computer
 * Select where you want to put the Template
 * Go in **"HackAndSlashTemplate"** & Execute **"HackAndSlashTemplate.uproject"**
 
-Then, add it to your Unreal
-
-⚠️ WIP ⚠️ 
+You should now be able to use the Template.
 
 # Tools
 
@@ -56,9 +54,8 @@ If you want more information, check [Ability](https://github.com/Naodo/HackAndSl
 
 ## Controls 
 
-Right Click : Move to the cursor position
-
-Hold Right Click : Move to the direction of the cursor 
+Right Click & Hold Right Click: Move to the cursor position
+Left Click, A, Z, E & R : Ability buttons
 
 # Informations 
 
