@@ -57,16 +57,6 @@ If you want more information, check [Ability](https://github.com/Naodo/HackAndSl
 Right Click & Hold Right Click: Move to the cursor position
 Left Click, A, Z, E & R : Ability buttons
 
-# Informations 
-
-Release : 0.6
-
-Developper : Arnaud Benier Moine
-
-Mail : _benier.arnaud@bellecour.pro_
-
-Student at Bellecour École in 2nd year of Game Programming.
-
 
 
 
