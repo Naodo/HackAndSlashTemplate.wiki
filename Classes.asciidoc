@@ -48,7 +48,15 @@ You can see both of aggro range when you focus the enemy in edit mode.
 
 ### Purpose
 
-Abilities are attacks the player and enemies will be using. All abilities can be used every type of players and enemies, only the animations has to be changed.
+Abilities are attacks the player and enemies will be using. All abilities can be used every type of players and enemies, only the animations has to be adapted to match the skeleton mesh of your character.
+
+In game, your abilities are represented by an icon that you choose during the ability's creation, if you hover them with your mouse, you can see the range of the ability.
+
+There is also icons on ability if they are special, for instance if you see this icon : 
+
+image::https://media.discordapp.net/attachments/764789917300686868/959824183230070825/HoldIcon.png?width=50&height=50[Video]
+
+This means the ability is a charged attack and the user has to keep the button pressed when launching it.
 
 ### How to Create
 
