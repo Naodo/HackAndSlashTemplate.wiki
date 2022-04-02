@@ -23,8 +23,10 @@ If you want to change assets in the template, you can use :
 
 First you'll have to Clone the repository on your computer
 
-* Click on the "Code" button on the main page
-* If you want the next updates of the project click "Open on GitHub Desktop" ( You'll need to download [Github Desktop](https://desktop.github.com) beforehand. )
+* Click on the **"Code"** button on the main page
+* Click **"Open on GitHub Desktop"** (You'll need to download [Github Desktop](https://desktop.github.com) beforehand. and create an account)
+* Select where you want to put the Template
+* Go in **"HackAndSlashTemplate"** & Execute **"HackAndSlashTemplate.uproject"**
 
 Then, add it to your Unreal
 
@@ -34,25 +36,19 @@ Then, add it to your Unreal
 
 ## Introduction to classes
 
-### I. Characters
-
-A Character is an actor that represent the players or enemies, both share a lot a lot of behaviors, for example, an ability created for a player can be used by an enemy, you'll just need to specified the condition of launching the ability. 
-
-If you want more information, check [Character](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#character)
-
-### II. Player
+### I. Player
 
 A player is the actor the player will be controlling. It'll also need a controller to work.
 
 If you want more information, check [Player](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#player)
 
-### III. Enemies
+### II. Enemies
 
 An enemy is an actor controlled by an AI, the ability it'll use will be random according if the player is in ability's range or not. 
 
 If you want more information, check [Enemy](https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#enemy)
 
-### IV. Ability
+### III. Ability
 
 An Ability is a type of attack your character will be using, it can be customize throught the parameters.
 
