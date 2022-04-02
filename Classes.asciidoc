@@ -10,7 +10,7 @@ If you want to change the size of your Player, change the *"Scale"* section in *
 
 ### How to Create
 
-If you want to created several type of player character with different abilities for example, you can *"Right Click"* on the content drawer, *"create a new "BLueprint Class"* and look for *"BP_Player"*. You can do this as many player character as you want
+If you want to created several type of player character with different abilities for example, you can *"Right Click"* on the content drawer, *"create a new "Blueprint Class"* and look for *"BP_Player"*. You can do this as many player character as you want
 
 ### Variables
 
