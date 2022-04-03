@@ -115,6 +115,55 @@ The Chest define the end of the level, once the player step on it, the game is o
 
 You can find the chest blueprint in the content drawer, in the *"Level"* directory.
 
+# UI
+
+This section gather all UI elements of the game , you can modify them but make sure to **not delete any element**.
+
+## Ability UI
+
+This is the UI that display the ability, it has : 
+
+* A Backgroung image
+* An Ability Image that display the icon of the ability
+* A Cooldown bar that display roughly the actual cooldown of the ability
+* An Ability Key text that display the key to press to launch the ability
+* An ABility Icon that display an icon if the ability has a special effect
+
+## Abilities UI
+
+It's the UI that display all the ability icons, it has 5 Ability UI in a row and you can move the abilities wherever you want.
+
+## Enemy Health Bar
+
+It's the health bar that is displayed on top of enemies, it has a single progress bar.
+
+## Player Health bar
+
+It's the health bar that is displayed at the top left of the screen, it has a single progress bar and you can move it wherever you want.
+
+## Charged Bar
+
+It's the bar that is displayed when you use a charging ability, it has a single progress bar and you can move it wherever you want.
+
+## Display Range
+
+This one is a little special since its not a user widget but an actor, you can change its static mesh and its materials
+
+## Lose UI 
+
+This widget is displayed when the player dies, it contains : 
+
+* A Lose text that display a text
+* A Restart Button that allow the player to restart the current level
+* A QuitButton that allow the player to quit the game
+
+## Win UI
+
+This widget is displayed when the player get the final https://github.com/Naodo/HackAndSlashTemplate/wiki/Classes#chest[Chest], it contains : 
+
+* A Won text that display a text
+* A QuitButton that allow the player to quit the game
+
 # Ability Animation
 
 The animation you want to trigger when launching your attack has to have a "Hit trigger" and a "Reset State", they're Animation Notify, 
