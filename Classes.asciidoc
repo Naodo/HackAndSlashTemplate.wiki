@@ -191,4 +191,4 @@ Reset State is an event that reset the state of your character so he can act aga
 
 Video example of how to implement : 
 
-image::https://user-images.githubusercontent.com/78229567/162238013-d8459cc5-ac27-4c6e-a5f8-db8d63827414.png[Video]
+image::https://user-images.githubusercontent.com/78229567/162238646-662a3e87-1547-4629-959d-f400f91ef363.gif[Animation]
