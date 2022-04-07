@@ -54,7 +54,7 @@ In game, your abilities are represented by an icon that you choose during the ab
 
 There is also icons on ability if they are special, for instance if you see this icon : 
 
-![image](https://user-images.githubusercontent.com/78229567/162237943-a1602104-53b0-4595-99f7-052144ea2f52.png)
+image::https://user-images.githubusercontent.com/78229567/162237943-a1602104-53b0-4595-99f7-052144ea2f52.png[ChargedIcon]
 
 This means the ability is a charged attack and the user has to keep the button pressed when launching it.
 
@@ -191,4 +191,4 @@ Reset State is an event that reset the state of your character so he can act aga
 
 Video example of how to implement : 
 
-![image](https://user-images.githubusercontent.com/78229567/162238013-d8459cc5-ac27-4c6e-a5f8-db8d63827414.png)
+image::https://user-images.githubusercontent.com/78229567/162238013-d8459cc5-ac27-4c6e-a5f8-db8d63827414.png[Video]
