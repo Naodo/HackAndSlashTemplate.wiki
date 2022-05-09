@@ -25,10 +25,15 @@ First you'll have to Clone the repository on your computer
 
 * Click on the **"Code"** button on the main page
 * Click **"Open on GitHub Desktop"** (You'll need to download [Github Desktop](https://desktop.github.com) beforehand. and create an account)
-* Select where you want to put the Template
+* Put the template in the Template directory of Unreal located at :
+
+On Windows
+>     C:\Program Files\Epic Games\UE_[version]\Templates 
+On Mac 
+>     /Users/Shared/Epic Games/UE_[version]/Templates 
 * Go in **"HackAndSlashTemplate"** & Execute **"HackAndSlashTemplate.uproject"**
 
-You should now be able to use the Template.
+You should now be able to use the Template when launching Unreal Engine 5.
 
 # Tools
 
